@@ -1,1 +1,0 @@
-# badar-electrical
